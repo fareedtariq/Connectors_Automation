@@ -1,0 +1,24 @@
+# Environment Configuration
+# Set ACTIVE_ENV to choose which environment to use
+# Options: dev, staging, prod
+
+ACTIVE_ENV=dev
+
+# Development Environment (enabled when ACTIVE_ENV=dev)
+DEV_BASE_URL=https://dev-backend.barie.ai/api
+DEV_EMAIL=
+DEV_PASSWORD=
+
+# Staging Environment (enabled when ACTIVE_ENV=staging)
+STAGING_BASE_URL=https://staging-backend.barie.ai/api
+STAGING_EMAIL=your.staging@email.com
+STAGING_PASSWORD=YourStagingPassword
+
+# Production Environment (enabled when ACTIVE_ENV=prod)
+PROD_BASE_URL=https://api.barie.ai/api
+PROD_EMAIL=your.prod@email.com
+PROD_PASSWORD=YourProdPassword
+
+# Polling Configuration
+POLL_INTERVAL=5
+MAX_POLL_ATTEMPTS=12

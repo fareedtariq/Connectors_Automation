@@ -1,0 +1,439 @@
+2026-02-04 12:58:47,131 - INFO - TEST EXECUTION STARTED
+2026-02-04 12:58:47,131 - INFO - 
+================================================================================
+2026-02-04 12:58:47,131 - INFO - STEP 1: LOGIN
+2026-02-04 12:58:47,132 - INFO - ================================================================================
+2026-02-04 12:58:48,764 - ERROR - Login failed: None
+2026-02-04 13:06:36,858 - INFO - TEST EXECUTION STARTED
+2026-02-04 13:06:36,858 - INFO - 
+================================================================================
+2026-02-04 13:06:36,858 - INFO - STEP 1: LOGIN
+2026-02-04 13:06:36,859 - INFO - ================================================================================
+2026-02-04 13:06:36,859 - INFO - Logging in as: fareed.cm@pf.com.pk
+2026-02-04 13:06:37,850 - INFO - Login response: 200 {"success":true,"message":"Login successful","data":{"user":{"id":"6979f8cc0b894298a50e31c7","name":"Muhammad Fareed","email":"fareed.cm@pf.com.pk","company":{"id":"6979f8cc0b894298a50e31c8","name":"Muhammad Fareed's Company","signup_from":"google","show_connectors":false,"show_publications":false},"date_of_birth":"2003-04-16","password_set":true,"profile_image":null,"profession":"other","agent_framework":false},"access_token":"jm0CnhqlpF6XPxJMGng58BCG2uaWoZ0PQKOsAix7xkb7rWGimGVaeZ4ha9N72mpiCviWnUP7WN5DPIAJ4PGg63wy3o7q9wi17bSh","token_type":"custom"}}
+2026-02-04 13:06:37,851 - ERROR - Token not found in response: {'success': True, 'message': 'Login successful', 'data': {'user': {'id': '6979f8cc0b894298a50e31c7', 'name': 'Muhammad Fareed', 'email': 'fareed.cm@pf.com.pk', 'company': {'id': '6979f8cc0b894298a50e31c8', 'name': "Muhammad Fareed's Company", 'signup_from': 'google', 'show_connectors': False, 'show_publications': False}, 'date_of_birth': '2003-04-16', 'password_set': True, 'profile_image': None, 'profession': 'other', 'agent_framework': False}, 'access_token': 'jm0CnhqlpF6XPxJMGng58BCG2uaWoZ0PQKOsAix7xkb7rWGimGVaeZ4ha9N72mpiCviWnUP7WN5DPIAJ4PGg63wy3o7q9wi17bSh', 'token_type': 'custom'}}
+2026-02-04 13:06:37,851 - ERROR - Login failed: None
+2026-02-04 13:08:02,121 - INFO - TEST EXECUTION STARTED
+2026-02-04 13:08:02,121 - INFO - 
+================================================================================
+2026-02-04 13:08:02,121 - INFO - STEP 1: LOGIN
+2026-02-04 13:08:02,122 - INFO - ================================================================================
+2026-02-04 13:08:02,122 - INFO - Logging in as: fareed.cm@pf.com.pk
+2026-02-04 13:08:03,020 - INFO - Login response: 200 {"success":true,"message":"Login successful","data":{"user":{"id":"6979f8cc0b894298a50e31c7","name":"Muhammad Fareed","email":"fareed.cm@pf.com.pk","company":{"id":"6979f8cc0b894298a50e31c8","name":"Muhammad Fareed's Company","signup_from":"google","show_connectors":false,"show_publications":false},"date_of_birth":"2003-04-16","password_set":true,"profile_image":null,"profession":"other","agent_framework":false},"access_token":"WP1KUxNaId8Y9nYVOSzVjsKSlsbFaksUkKNOUcjiol7HAhCrobEO1OY2RfiLBdDuFVylRxS0LJMCMlumRWpbugZXPITcdQEGjc7s","token_type":"custom"}}
+2026-02-04 13:08:03,022 - INFO - Auth token set
+2026-02-04 13:08:03,023 - INFO - [OK] Login successful - Token saved
+2026-02-04 13:08:03,023 - INFO - [OK] Login successful
+2026-02-04 13:08:03,024 - INFO - 
+================================================================================
+2026-02-04 13:08:03,024 - INFO - STEP 2: CHECK CONNECTOR
+2026-02-04 13:08:03,024 - INFO - ================================================================================
+2026-02-04 13:08:03,510 - INFO - Connector: hugging_face
+2026-02-04 13:08:03,511 - INFO - ID: 6981923177c0f27b290122a3
+2026-02-04 13:08:03,512 - INFO - Status: CONNECTED
+2026-02-04 13:08:03,513 - INFO - 
+================================================================================
+2026-02-04 13:08:03,513 - INFO - STEP 3: READ PROMPTS FROM CSV
+2026-02-04 13:08:03,514 - INFO - ================================================================================
+2026-02-04 13:08:03,535 - INFO - Loaded 8 prompts from CSV
+2026-02-04 13:08:03,538 - INFO - [OK] Loaded 8 prompts
+2026-02-04 13:08:03,538 - INFO - 
+================================================================================
+2026-02-04 13:08:03,538 - INFO - STEP 4: EXECUTE PROMPTS
+2026-02-04 13:08:03,538 - INFO - ================================================================================
+2026-02-04 13:08:03,539 - INFO - [1/8] Executing TC_HF_001
+2026-02-04 13:08:25,272 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 117, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 94, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 61, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 13:08:25,278 - INFO - [2/8] Executing TC_HF_002
+2026-02-04 13:08:58,120 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 117, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 94, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 61, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 13:08:58,122 - INFO - [3/8] Executing TC_HF_003
+2026-02-04 13:09:25,733 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 117, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 94, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 61, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 13:09:25,735 - INFO - [4/8] Executing TC_HF_004
+2026-02-04 13:10:04,104 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 117, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 94, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 61, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 13:10:04,106 - INFO - [5/8] Executing TC_HF_005
+2026-02-04 13:11:14,567 - INFO - [6/8] Executing TC_HF_006
+2026-02-04 13:11:14,869 - ERROR - Prompt send failed: 400
+2026-02-04 13:11:14,870 - INFO - [7/8] Executing TC_HF_007
+2026-02-04 13:11:15,193 - ERROR - Prompt send failed: 400
+2026-02-04 13:11:15,193 - INFO - [8/8] Executing TC_HF_008
+2026-02-04 13:11:15,491 - ERROR - Prompt send failed: 400
+2026-02-04 13:11:15,492 - INFO - 
+================================================================================
+2026-02-04 13:11:15,492 - INFO - STEP 5: SAVE RESULTS
+2026-02-04 13:11:15,493 - INFO - ================================================================================
+2026-02-04 13:11:15,520 - INFO - Results saved to reports\barie_chat.csv
+2026-02-04 13:11:15,520 - INFO - TEST EXECUTION COMPLETED
+2026-02-04 14:11:49,332 - INFO - TEST EXECUTION STARTED
+2026-02-04 14:11:49,334 - INFO - 
+================================================================================
+2026-02-04 14:11:49,336 - INFO - STEP 1: LOGIN
+2026-02-04 14:11:49,336 - INFO - ================================================================================
+2026-02-04 14:11:49,337 - INFO - Logging in as: fareed.cm@pf.com.pk
+2026-02-04 14:11:50,507 - INFO - Login response: 200 {"success":true,"message":"Login successful","data":{"user":{"id":"6979f8cc0b894298a50e31c7","name":"Muhammad Fareed","email":"fareed.cm@pf.com.pk","company":{"id":"6979f8cc0b894298a50e31c8","name":"Muhammad Fareed's Company","signup_from":"google","show_connectors":false,"show_publications":false},"date_of_birth":"2003-04-16","password_set":true,"profile_image":null,"profession":"other","agent_framework":false},"access_token":"yp7FFhLka1zSIEOFMkLmmWEH3FgNtCS379hbPmxUfkxobM4uJIxhUHYjwQ5FA9QA3ZvIceZ1E61FTRyg2wpZTtGGBeoUbAvzO23Y","token_type":"custom"}}
+2026-02-04 14:11:50,509 - INFO - Auth token set
+2026-02-04 14:11:50,510 - INFO - [OK] Login successful - Token saved
+2026-02-04 14:11:50,511 - INFO - [OK] Login successful
+2026-02-04 14:11:50,513 - INFO - 
+================================================================================
+2026-02-04 14:11:50,514 - INFO - STEP 2: CHECK CONNECTOR
+2026-02-04 14:11:50,514 - INFO - ================================================================================
+2026-02-04 14:11:50,751 - INFO - Connector: hugging_face
+2026-02-04 14:11:50,752 - INFO - ID: 6981923177c0f27b290122a3
+2026-02-04 14:11:50,753 - INFO - Status: CONNECTED
+2026-02-04 14:11:50,754 - INFO - 
+================================================================================
+2026-02-04 14:11:50,754 - INFO - STEP 3: READ PROMPTS FROM CSV
+2026-02-04 14:11:50,755 - INFO - ================================================================================
+2026-02-04 14:11:50,807 - INFO - Loaded 8 prompts from CSV
+2026-02-04 14:11:50,812 - INFO - [OK] Loaded 8 prompts
+2026-02-04 14:11:50,812 - INFO - 
+================================================================================
+2026-02-04 14:11:50,813 - INFO - STEP 4: EXECUTE PROMPTS
+2026-02-04 14:11:50,813 - INFO - ================================================================================
+2026-02-04 14:11:50,813 - INFO - [1/8] Executing TC_HF_001
+2026-02-04 14:12:11,914 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:12:11,919 - INFO - [2/8] Executing TC_HF_002
+2026-02-04 14:12:43,555 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:12:43,557 - INFO - [3/8] Executing TC_HF_003
+2026-02-04 14:13:10,069 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:13:10,070 - INFO - [4/8] Executing TC_HF_004
+2026-02-04 14:13:57,561 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:13:57,564 - INFO - [5/8] Executing TC_HF_005
+2026-02-04 14:14:35,168 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:14:35,172 - INFO - [6/8] Executing TC_HF_006
+2026-02-04 14:14:45,918 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:14:45,921 - INFO - [7/8] Executing TC_HF_007
+2026-02-04 14:15:17,458 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:15:17,461 - INFO - [8/8] Executing TC_HF_008
+2026-02-04 14:15:28,209 - ERROR - 'str' object has no attribute 'get'
+Traceback (most recent call last):
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\run_test.py", line 117, in main
+    result = prompt_page.execute_prompt(
+        prompt_id=prompt_data.get('id'),
+    ...<3 lines>...
+        connector_id=connector_id
+    )
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 122, in execute_prompt
+    prompt_content, reply_content, logs, validated = self.extract_data(
+                                                     ~~~~~~~~~~~~~~~~~^
+        chat_response,
+        ^^^^^^^^^^^^^^
+        prompt_text,
+        ^^^^^^^^^^^^
+        function_name
+        ^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 99, in extract_data
+    command_validated = self.validate_command_execution(logs_data, expected_cmd)
+  File "C:\Users\hpfar\Downloads\barie_pom_windows_fixed\barie_pom_simple\pages\prompt_page.py", line 62, in validate_command_execution
+    result = str(log_entry.get("log", {}).get("result", ""))
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'get'
+2026-02-04 14:15:28,211 - INFO - 
+================================================================================
+2026-02-04 14:15:28,211 - INFO - STEP 5: SAVE RESULTS
+2026-02-04 14:15:28,212 - INFO - ================================================================================
+2026-02-04 14:15:28,248 - INFO - Results saved to reports\barie_chat.csv
+2026-02-04 14:15:28,257 - INFO - TEST EXECUTION COMPLETED
+2026-02-04 14:19:05,768 - INFO - TEST EXECUTION STARTED
+2026-02-04 14:19:05,768 - INFO - 
+================================================================================
+2026-02-04 14:19:05,768 - INFO - STEP 1: LOGIN
+2026-02-04 14:19:05,768 - INFO - ================================================================================
+2026-02-04 14:19:05,778 - INFO - Auth token set
+2026-02-04 14:19:05,778 - INFO - Using saved token
+2026-02-04 14:19:05,783 - INFO - [OK] Login successful
+2026-02-04 14:19:05,783 - INFO - 
+================================================================================
+2026-02-04 14:19:05,784 - INFO - STEP 2: CHECK CONNECTOR
+2026-02-04 14:19:05,784 - INFO - ================================================================================
+2026-02-04 14:19:07,547 - INFO - Connector: hugging_face
+2026-02-04 14:19:07,548 - INFO - ID: 6981923177c0f27b290122a3
+2026-02-04 14:19:07,548 - INFO - Status: CONNECTED
+2026-02-04 14:19:07,549 - INFO - 
+================================================================================
+2026-02-04 14:19:07,549 - INFO - STEP 3: READ PROMPTS FROM CSV
+2026-02-04 14:19:07,550 - INFO - ================================================================================
+2026-02-04 14:19:07,557 - INFO - Loaded 8 prompts from CSV
+2026-02-04 14:19:07,564 - INFO - [OK] Loaded 8 prompts
+2026-02-04 14:19:07,567 - INFO - 
+================================================================================
+2026-02-04 14:19:07,567 - INFO - STEP 4: EXECUTE PROMPTS
+2026-02-04 14:19:07,567 - INFO - ================================================================================
+2026-02-04 14:19:07,568 - INFO - [1/8] Executing TC_HF_001
+2026-02-04 14:19:29,770 - INFO - [2/8] Executing TC_HF_002
+2026-02-04 14:19:57,520 - INFO - [3/8] Executing TC_HF_003
+2026-02-04 14:20:25,269 - INFO - [4/8] Executing TC_HF_004
+2026-02-04 14:21:04,185 - INFO - [5/8] Executing TC_HF_005
+2026-02-04 14:21:43,063 - INFO - [6/8] Executing TC_HF_006
+2026-02-04 14:21:54,213 - INFO - [7/8] Executing TC_HF_007
+2026-02-04 14:22:28,112 - INFO - [8/8] Executing TC_HF_008
+2026-02-04 14:22:39,312 - INFO - 
+================================================================================
+2026-02-04 14:22:39,313 - INFO - STEP 5: SAVE RESULTS
+2026-02-04 14:22:39,313 - INFO - ================================================================================
+2026-02-04 14:22:39,331 - INFO - Results saved to reports\barie_chat.csv
+2026-02-04 14:22:39,339 - INFO - TEST EXECUTION COMPLETED

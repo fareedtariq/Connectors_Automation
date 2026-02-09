@@ -1,0 +1,9 @@
+step,function_name,test_type,prompt,id
+1,hf_whoami,positive,Use the Hugging Face API to identify the currently authenticated user and return profile details.,TC_HF_001
+2,space_search,positive,Search Hugging Face Spaces and return a list of popular or trending spaces.,TC_HF_002
+3,model_search,positive,Search Hugging Face models related to text generation and list the most relevant results.,TC_HF_003
+4,paper_search,positive,Search recent AI research papers available on Hugging Face and summarize the findings.,TC_HF_004
+5,dataset_search,positive,Search Hugging Face datasets related to natural language processing and return key details.,TC_HF_005
+6,hub_repo_details,positive,Fetch detailed information about a specific Hugging Face Hub repository.,TC_HF_006
+7,hf_doc_search,positive,Search the Hugging Face documentation for information related to model usage.,TC_HF_007
+8,hf_doc_fetch,positive,Fetch and return the complete Hugging Face documentation for a specific topic.,TC_HF_008
